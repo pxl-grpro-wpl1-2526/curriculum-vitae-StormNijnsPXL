@@ -66,38 +66,36 @@ body {
 
 .language-skills-split {
     display: flex;
-    justify-content: center;
+    justify-content: left;
     height: 100%;
     width: 100%;
-    .language-skills-left {
-        width: 50%;
-        height: 100%;
+    .circle {
+        border-width: .5rem;
+        border-style: solid;
     }
-    .language-skills-right {
-        display: flex;
-        gap: 1rem;
-        justify-content: center;
-        align-items: center;
-        width: 50%;
-        height: 100%;
-        .circle {
-            border-width: .5rem;
-            border-style: solid;
-        }
+    #language-skills-body td {
+        width: auto;
+        padding: .25rem 1rem;
+        border: 1px solid rgb(100,100,100);
+        background-color: rgb(50,50,50);
+        border-radius: .5rem;
+    }
+    #language-skills-body tr:nth-child(odd) .language-item {
+        /*blue*/
+        border-color: rgb(100,160,255);
+    }
+
+    #language-skills-body tr:nth-child(even) .language-item {
+        /*red*/
+        border-color: rgb(255,70,70);
     }
 }
 
 .skill-item {
+    /*yellow*/
     border: 2px solid rgb(255,255,0);
     width: fit-content;
     padding: 3px;
     border-radius: .5rem;
     text-align: center;
-    margin-bottom: .5rem;
-}
-.red {
-    border-color: rgb(255,70,70);
-}
-.blue {
-    border-color: rgb(100,160,255);
 }
