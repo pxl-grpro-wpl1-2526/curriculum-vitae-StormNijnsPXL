@@ -7,12 +7,44 @@
     background-color: transparent;
 }
 
-body {
+.background-tile-img {
+    margin-top: 0;
+    padding-top: 0;
+
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-image: url("/images/backgroundTile.png");
+    opacity: .2;
+    z-index: -1;
 }
 
 .color-dark {background-color: rgb(20, 20, 20);}
 .color-mild {background-color: rgb(40, 40, 40);}
 .color-light {background-color: rgb(100, 100, 100);}
+
+.introduction div {
+    display: flex;
+}
+.introduction-left {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    h1 {
+        font-size: 40px;
+    }
+    p {
+        font-size: 20px;
+    }
+}
+.introduction-right {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    width: 40%;
+}
 
 .profile-picture-link {
     :hover {
@@ -20,6 +52,8 @@ body {
     }
 
     .profile-picture {
+        position: relative;
+        right: 0;
         margin: 1rem;
         border-radius: 100%;
         border: 5px solid rgb(255,255,255);
@@ -35,19 +69,26 @@ body {
     padding: 1rem;
     border-radius: .5rem;
     border: 1px solid rgb(100,100,100);
-    h1 {
-        font-weight: bold;
-        margin-bottom: .5rem;
-    }
 }
 
 .container {
     display: flex;
     justify-content: center;
-    margin: .5rem;
+    margin: 2rem .5rem;
     .rounded-container {
         width: min(50rem, 95%);
     }
+}
+
+section.container > div:hover {
+    box-shadow: .1rem .1rem .1rem rgb(255,0,0);
+}
+
+section h1 {
+    text-align: center;
+    margin-bottom: .5rem;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px rgb(0,0,0);
 }
 
 .circle {
@@ -123,7 +164,11 @@ footer {
     justify-content: space-between;
     border: 1px solid rgb(100,100,100);
     padding: .25rem;
-    :hover {
+    a {
+        text-decoration: none;
+    }
+    a:hover {
         color: rgb(255, 70, 70);
+        text-decoration: underline;
     }
 }
