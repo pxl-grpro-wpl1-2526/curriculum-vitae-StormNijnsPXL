@@ -14,10 +14,16 @@ body {
 .color-mild {background-color: rgb(40, 40, 40);}
 .color-light {background-color: rgb(100, 100, 100);}
 
-.profile-picture {
-    margin: 1rem;
-    border-radius: 100%;
-    border: 5px solid rgb(255,255,255);
+.profile-picture-link {
+    :hover {
+        box-shadow: .25rem .25rem .25rem rgb(255,100,100);
+    }
+
+    .profile-picture {
+        margin: 1rem;
+        border-radius: 100%;
+        border: 5px solid rgb(255,255,255);
+    }
 }
 
 .rounded-button {
