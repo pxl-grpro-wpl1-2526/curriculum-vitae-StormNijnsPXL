@@ -8,9 +8,6 @@
 }
 
 .background-tile-img {
-    margin-top: 0;
-    padding-top: 0;
-
     position: fixed;
     height: 100%;
     width: 100%;
@@ -19,6 +16,7 @@
     z-index: -1;
 }
 
+/*Hoofdkleuren*/
 .color-dark {background-color: rgb(20, 20, 20);}
 .color-mild {background-color: rgb(40, 40, 40);}
 .color-light {background-color: rgb(100, 100, 100);}
@@ -26,7 +24,6 @@
 .introduction.container {
     margin-top: 0;
 }
-
 .introduction div {
     display: flex;
 }
@@ -56,6 +53,8 @@
     }
 
     .profile-picture {
+        width: 80%;
+        aspect-ratio: 1;
         position: relative;
         right: 0;
         margin: 1rem;
@@ -161,6 +160,7 @@ section h1 {
         }
     }
 }
+
 footer {
     margin-top: 5vh;
     display: flex;
@@ -175,4 +175,51 @@ footer {
         color: rgb(255, 70, 70);
         text-decoration: underline;
     }
+}
+
+.language-list-item {
+    border: 2px solid rgb(255,255,255);
+    width: 100%;
+    padding: 3px;
+    border-radius: .5rem;
+    text-align: center;
+}
+
+.desktop {
+    visibility: visible;
+}
+.mobile {
+    visibility: collapse;
+}
+
+
+
+.dutch-flag {
+    background-image: url("/images/flag-nl.png");
+    background-repeat: repeat-x;
+    background-position: center center;
+    background-size: contain;
+}
+
+.english-flag {
+    background-image: url("/images/flag-en.png");
+    background-repeat: repeat-x;
+    background-position: center center;
+    background-size: contain;
+}
+
+.language-skills-mobile .language-list-item {
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    width: 100%;
+    p {
+        text-shadow: 1px 1px 2px rgb(0,0,0);
+        stroke: rgb(0,0,0);
+        stroke-size: 5rem;
+        width: 100%;
+        opacity: 1;
+        z-index: 2;
+    }
+    opacity: 1;
+    z-index: -1;
 }
