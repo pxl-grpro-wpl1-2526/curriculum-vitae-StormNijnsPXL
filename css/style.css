@@ -23,6 +23,10 @@
 .color-mild {background-color: rgb(40, 40, 40);}
 .color-light {background-color: rgb(100, 100, 100);}
 
+.introduction.container {
+    margin-top: 0;
+}
+
 .introduction div {
     display: flex;
 }
