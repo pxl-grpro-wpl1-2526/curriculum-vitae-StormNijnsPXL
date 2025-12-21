@@ -192,7 +192,21 @@ footer {
     visibility: collapse;
 }
 
-
+/*GSM*/
+@media screen and (width < 576px) {
+    .introduction-left h1 {
+        font-size: 30px;
+    }
+    .introduction-left p {
+        font-size: 15px;
+    }
+    .desktop {
+        visibility: collapse;
+    }
+    .mobile {
+        visibility: visible;
+    }
+}
 
 .dutch-flag {
     background-image: url("/images/flag-nl.png");
