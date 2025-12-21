@@ -11,7 +11,7 @@
     position: fixed;
     height: 100%;
     width: 100%;
-    background-image: url("/images/backgroundTile.png");
+    background-image: url("https://background-tiles.com/overview/blue/patterns/large/1058.png");
     opacity: .2;
     z-index: -1;
 }
@@ -186,10 +186,10 @@ footer {
 }
 
 .desktop {
-    visibility: visible;
+    display: block;
 }
 .mobile {
-    visibility: collapse;
+    display: none;
 }
 
 .dutch-flag {
@@ -231,10 +231,10 @@ footer {
         font-size: 15px;
     }
     .desktop {
-        visibility: collapse;
+        display: none;
     }
     .mobile {
-        visibility: visible;
+        display: block;
     }
 }
 
